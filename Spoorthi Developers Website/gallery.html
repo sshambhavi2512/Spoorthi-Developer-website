@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Project Gallery - Spoorthi Developers" />
+    <title>Gallery - Spoorthi Developers</title>
+    <!-- Redirect to home page if not visited yet -->
+    <script>
+      if (!sessionStorage.getItem("visited_home")) {
+        window.location.href = "index.html";
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>
+            <img src="images/hero/logo.png" alt="logo" width="45" height="35" />
+            Spoorthi <span>Developers</span>
+          </h1>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="header-content">
+        <h1 class="slide-in-bottom">Our Projects Gallery</h1>
+        <p class="fade-in">Explore Our Magnificent Constructions</p>
+      </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="gallery-filters animate-on-scroll">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="residential">
+            Residential
+          </button>
+          <button class="filter-btn" data-filter="commercial">
+            Commercial
+          </button>
+          <button class="filter-btn" data-filter="villa">Luxury Villas</button>
+          <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Gallery Item 1 -->
+          <div
+            class="gallery-item animate-on-scroll"
+            data-category="residential"
+          >
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Spoorthi Heights</h3>
+                <p>Premium Apartments</p>
+                <button class="btn btn-light" onclick="openLightbox(0)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item animate-on-scroll" data-category="villa">
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Luxury Villas</h3>
+                <p>Independent Houses</p>
+                <button class="btn btn-light" onclick="openLightbox(1)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 -->
+          <div
+            class="gallery-item animate-on-scroll"
+            data-category="commercial"
+          >
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Business Hub</h3>
+                <p>Commercial Complex</p>
+                <button class="btn btn-light" onclick="openLightbox(2)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4 -->
+          <div
+            class="gallery-item animate-on-scroll"
+            data-category="residential"
+          >
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Green Valley</h3>
+                <p>Eco-Friendly Homes</p>
+                <button class="btn btn-light" onclick="openLightbox(3)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5 -->
+          <div class="gallery-item animate-on-scroll" data-category="ongoing">
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Skyline Towers</h3>
+                <p>Under Construction</p>
+                <button class="btn btn-light" onclick="openLightbox(4)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 6 -->
+          <div class="gallery-item animate-on-scroll" data-category="villa">
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Royal Estates</h3>
+                <p>Premium Villas</p>
+                <button class="btn btn-light" onclick="openLightbox(5)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 7 -->
+          <!-- <div
+            class="gallery-item animate-on-scroll"
+            data-category="residential"
+          >
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>City Center</h3>
+                <p>Urban Living</p>
+                <button class="btn btn-light" onclick="openLightbox(6)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- Gallery Item 8 -->
+          <!-- <div
+            class="gallery-item animate-on-scroll"
+            data-category="commercial"
+          >
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Tech Park</h3>
+                <p>IT Complex</p>
+                <button class="btn btn-light" onclick="openLightbox(7)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- Gallery Item 9 -->
+          <!-- <div class="gallery-item animate-on-scroll" data-category="ongoing">
+            <div class="gallery-image">
+              <div class="gallery-overlay">
+                <h3>Paradise Homes</h3>
+                <p>Launching Soon</p>
+                <button class="btn btn-light" onclick="openLightbox(8)">
+                  <i class="fas fa-search-plus"></i> View
+                </button>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" onclick="closeLightbox()">
+        <i class="fas fa-times"></i>
+      </button>
+      <button class="lightbox-prev" onclick="changeLightboxImage(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="lightbox-next" onclick="changeLightboxImage(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightbox-image" src="" alt="Project Image" />
+        <div class="lightbox-caption">
+          <h3 id="lightbox-title">Project Title</h3>
+          <p id="lightbox-description">Project Description</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>Spoorthi Developers</h3>
+            <p>
+              Building dreams with quality, integrity, and excellence since
+              2010.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="https://wa.me/+919972014703"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://www.instagram.com/spoorthideveloper?igsh=MTd3bDQzbHhkeHR5cw=="><i class="fab fa-instagram"></i></a>
+              <!-- <a href="#"><i class="fab fa-linkedin"></i></a> -->
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Residential Projects</a></li>
+              <li><a href="#">Commercial Spaces</a></li>
+              <li><a href="#">Luxury Villas</a></li>
+              <li><a href="#">Custom Homes</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>  #418 4Th Floor 2 Urdu Teachers Layout Near M Pro Palace Hotel Mysore
+              </li>
+              <li><i class="fas fa-phone"></i> +91 99720 14703</li>
+              <li>
+                <i class="fas fa-envelope"></i> Spoorthidevelopers703@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spoorthi Developers. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

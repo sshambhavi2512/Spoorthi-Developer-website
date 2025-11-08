@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Spoorthi Developers - Premium Real Estate Development"
+    />
+    <title>Spoorthi Developers - Building Dreams</title>
+    <!-- Mark that home page has been visited -->
+    <script>
+      sessionStorage.setItem("visited_home", "true");
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>
+            <img src="images/hero/logo.png" alt="logo" width="45" height="35" />
+            Spoorthi <span>Developers</span>
+          </h1>
+        </div>
+        <ul class="nav-menu" id="nav-menu"> 
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero">
+      <div class="hero-slider">
+        <div class="slide active">
+          <div class="slide-content">
+            <h1 class="slide-in-left">Welcome to Spoorthi Developers</h1>
+            <p class="slide-in-right">
+              Building Your Dreams, One Home at a Time
+            </p>
+            <a href="gallery.html" class="btn btn-primary fade-in"
+              >Explore Projects</a
+            >
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-content">
+            <h1 class="slide-in-left">Luxury Living Spaces</h1>
+            <p class="slide-in-right">Modern Architecture Meets Comfort</p>
+            <a href="contact.html" class="btn btn-primary fade-in"
+              >Get In Touch</a
+            >
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-content">
+            <h1 class="slide-in-left">Premium Constructions</h1>
+            <p class="slide-in-right">Quality That Speaks For Itself</p>
+            <a href="about.html" class="btn btn-primary fade-in">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="prev" onclick="changeSlide(-1)">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="next" onclick="changeSlide(1)">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="slider-dots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+    </section>
+
+    <!-- Floating Stats -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card animate-on-scroll">
+            <div class="stat-icon"><i class="fas fa-building"></i></div>
+            <h3 class="counter" data-target="20">0</h3>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-card animate-on-scroll">
+            <div class="stat-icon"><i class="fas fa-users"></i></div>
+            <h3 class="counter" data-target="80">0</h3>
+            <p>Happy Clients</p>
+          </div>
+          <div class="stat-card animate-on-scroll">
+            <div class="stat-icon"><i class="fas fa-award"></i></div>
+            <h3 class="counter" data-target="1.5">0</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat-card animate-on-scroll">
+            <div class="stat-icon"><i class="fas fa-city"></i></div>
+            <h3 class="counter" data-target="10">0</h3>
+            <p>Ongoing Projects</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Why Choose Us</h2>
+        <div class="features-grid">
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <i class="fas fa-drafting-compass"></i>
+            </div>
+            <h3>Modern Design</h3>
+            <p>
+              Contemporary architecture that blends aesthetics with
+              functionality
+            </p>
+          </div>
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Quality Assurance</h3>
+            <p>Premium materials and construction standards guaranteed</p>
+          </div>
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <h3>Best Pricing</h3>
+            <p>Competitive prices without compromising on quality</p>
+          </div>
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Always available to assist with your queries and concerns</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card animate-on-scroll">
+            <div class="project-image">
+              <div class="project-overlay">
+                <a href="gallery.html" class="btn btn-secondary"
+                  >View Details</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Spoorthi Heights</h3>
+              <!-- <p><i class="fas fa-map-marker-alt"></i> Downtown Area</p> -->
+            </div>
+          </div>
+          <div class="project-card animate-on-scroll">
+            <div class="project-image">
+              <div class="project-overlay">
+                <a href="gallery.html" class="btn btn-secondary"
+                  >View Details</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Green Valley Residency</h3>
+              <!-- <p><i class="fas fa-map-marker-alt"></i> Suburban Paradise</p> -->
+            </div>
+          </div>
+          <div class="project-card animate-on-scroll">
+            <div class="project-image">
+              <div class="project-overlay">
+                <a href="gallery.html" class="btn btn-secondary"
+                  >View Details</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Luxury Villas</h3>
+              <!-- <p><i class="fas fa-map-marker-alt"></i> Premium Locations</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">What Our Clients Say</h2>
+        <div class="testimonials-slider">
+          <div class="testimonial-card active">
+            <div class="testimonial-content">
+              <i class="fas fa-quote-left"></i>
+              <p>
+                Spoorthi Developers transformed our dream into reality. The
+                attention to detail and quality of construction is outstanding!
+              </p>
+              <div class="testimonial-author">
+                <h4>Rajesh Kumar</h4>
+                <span>Homeowner</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <i class="fas fa-quote-left"></i>
+              <p>
+                Professional team, timely delivery, and excellent customer
+                service. Highly recommended for anyone looking for quality
+                construction.
+              </p>
+              <div class="testimonial-author">
+                <h4>Priya Sharma</h4>
+                <span>Property Investor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <i class="fas fa-quote-left"></i>
+              <p>
+                Best decision we made! Beautiful design, strong construction,
+                and great value for money. Thank you Spoorthi Developers!
+              </p>
+              <div class="testimonial-author">
+                <h4>Amit Patel</h4>
+                <span>Villa Owner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content animate-on-scroll">
+          <h2>Ready to Build Your Dream Home?</h2>
+          <p>
+            Let's turn your vision into reality with our expert construction
+            services
+          </p>
+          <a href="contact.html" class="btn btn-light">Contact Us Today</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>Spoorthi Developers</h3>
+            <p>
+              Building dreams with quality, integrity, and excellence since
+              2023.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="https://wa.me/+919972014703"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/spoorthideveloper?igsh=MTd3bDQzbHhkeHR5cw=="
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <!-- <a href="#"><i class="fab fa-linkedin"></i></a> -->
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Residential Projects</a></li>
+              <li><a href="#">Commercial Spaces</a></li>
+              <li><a href="#">Luxury Villas</a></li>
+              <li><a href="#">Custom Homes</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>  #418 4Th Floor 2 Urdu Teachers Layout Near M Pro Palace Hotel Mysore
+              </li>
+              <li><i class="fas fa-phone"></i> +91 99720 14703</li>
+              <li>
+                <i class="fas fa-envelope"></i> Spoorthidevelopers703@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spoorthi Developers. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

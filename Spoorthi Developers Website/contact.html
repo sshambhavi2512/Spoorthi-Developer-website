@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Us - Spoorthi Developers" />
+    <title>Contact Us - Spoorthi Developers</title>
+    <!-- Redirect to home page if not visited yet -->
+    <script>
+      if (!sessionStorage.getItem("visited_home")) {
+        window.location.href = "index.html";
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>
+            <img src="images/hero/logo.png" alt="logo" width="45" height="35" />
+            Spoorthi <span>Developers</span>
+          </h1>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="header-content">
+        <h1 class="slide-in-bottom">Get In Touch</h1>
+        <p class="fade-in">We'd Love to Hear From You</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="contact-form-container animate-on-scroll">
+            <h2>Send Us a Message</h2>
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Enter your name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="Enter your email"
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  placeholder="Enter your phone"
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  placeholder="What is this regarding?"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Tell us more about your requirements..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-container animate-on-scroll">
+            <h2>Contact Information</h2>
+            <div class="contact-info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Our Office</h3>
+                  <p>
+                     #418 4Th Floor 2 Urdu <br/> Teachers Layout Near M Pro Palace Hotel<br/> Mysore
+                  </p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Phone Numbers</h3>
+                  <p>
+                    Main: +91 99720 14703<br />
+                    Sales: +91 098 765 4321<br />
+                    <!-- Support: +91 111 222 3333 -->
+                  </p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Email Addresses</h3>
+                  <p>
+                    General: Spoorthidevelopers703@gmail.com
+                    <!-- <br />Sales: sales@spoorthi.com<br />Support:
+                    support@spoorthi.com -->
+                  </p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Working Hours</h3>
+                  <p>
+                    Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM -
+                    4:00 PM<br />Sunday: Closed
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="contact-social">
+              <h3>Follow Us</h3>
+              <div class="social-buttons">
+                <a href="#" class="social-btn facebook"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="https://wa.me/+919972014703" class="social-btn whatsapp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a href="https://www.instagram.com/spoorthideveloper?igsh=MTd3bDQzbHhkeHR5cw==" class="social-btn instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="social-btn youtube"
+                ><i class="fab fa-youtube"></i
+                  ></a>
+                  <!-- <a href="#" class="social-btn linkedin"
+                    ><i class="fab fa-linkedin-in"></i
+                  ></a> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Find Us Here</h2>
+        <div class="map-container animate-on-scroll">
+          <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p>Map Location</p>
+            <small
+              >Gowdas Hotel First Floor, Near Kavery Hospital, Deve Gowda
+              Circle, Siddhartha Layout-570011</small
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Contact CTA -->
+    <section class="quick-contact">
+      <div class="container">
+        <div class="quick-contact-grid">
+          <div class="quick-contact-card animate-on-scroll">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Call Us Now</h3>
+            <p>Speak directly with our team</p>
+            <a href="tel:+91 99720 14703" class="btn btn-secondary"
+              >+91 99720 14703</a
+            >
+          </div>
+          <div class="quick-contact-card animate-on-scroll">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Schedule a Visit</h3>
+            <p>Tour our projects in person</p>
+            <a href="#" class="btn btn-secondary">Book Appointment</a>
+          </div>
+          <div class="quick-contact-card animate-on-scroll">
+            <i class="fas fa-envelope-open-text"></i>
+            <h3>Email Us</h3>
+            <p>Send us your queries</p>
+            <a href="mailto:Spoorthidevelopers703@gmail.com" class="btn btn-secondary"
+              >Spoorthidevelopers703@gmail.com</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>Spoorthi Developers</h3>
+            <p>
+              Building dreams with quality, integrity, and excellence since
+              2010.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a
+                href="
+              https://wa.me/919876543210"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="https://www.instagram.com/spoorthideveloper?igsh=MTd3bDQzbHhkeHR5cw=="><i class="fab fa-instagram"></i></a>
+              <!-- <a href="#"><i class="fab fa-linkedin"></i></a> -->
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Residential Projects</a></li>
+              <li><a href="#">Commercial Spaces</a></li>
+              <li><a href="#">Luxury Villas</a></li>
+              <li><a href="#">Custom Homes</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>  #418 4Th Floor 2 Urdu Teachers Layout Near M Pro Palace Hotel Mysore
+              </li>
+              <li><i class="fas fa-phone"></i> +91 99720 14703</li>
+              <li>
+                <i class="fas fa-envelope"></i> Spoorthidevelopers703@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spoorthi Developers. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
